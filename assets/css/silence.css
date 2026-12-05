@@ -1,0 +1,12 @@
+/* Silence timers + deadline chips (js/silence.js) */
+.silence, .deadline { display: inline-block; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.02em; padding: 0.28rem 0.6rem; border-radius: 999px; margin: 0.35rem 0; white-space: nowrap; }
+.silence { background: #fdf3d7; color: #6b5310; border: 1.5px solid #c9a227; }
+.silence.answered { background: #e6f2e6; color: #28532a; border-color: #5b8a5e; }
+.deadline { background: #fdeaea; color: #7c1d1d; border: 1.5px solid #b03a3a; }
+.deadline.overdue { background: #b03a3a; color: #fff; }
+
+/* Default clocks (added Oct 28, 2026 — zero-grace rule): tick UP from a
+   blown records deadline; deep red block, distinct from gold silence
+   chips and the red-outline deadline countdowns. */
+.defaultclock { display: inline-block; font-size: 0.88rem; font-weight: 800; letter-spacing: 0.02em; padding: 0.34rem 0.7rem; border-radius: 6px; margin: 0.35rem 0; white-space: nowrap; background: #7c1d1d; color: #fff; border: 2px solid #2b0606; }
+.defaultclock.cured { background: #e6f2e6; color: #28532a; border-color: #5b8a5e; }

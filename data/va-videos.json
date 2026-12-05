@@ -1,0 +1,129 @@
+{
+  "sourceChannel": "https://www.youtube.com/@bowmanwebservices/videos",
+  "checkedOn": "2026-06-28",
+  "notes": "VA-related BowmanWebServices videos preserved for research-backed Brown Water Veterans pages. Some may be redone later, but the existing uploads still have value because they have been public for a while.",
+  "videos": [
+    {
+      "id": "c4DBDOu1do0",
+      "title": "The VA Approved My Dying Father's Mobility Equipment - Four Months Later, Nothing",
+      "length": "5:42",
+      "topic": "founding story, approved equipment delay",
+      "researchStatus": "source story available, needs supporting evidence links",
+      "embedTarget": "/dad/",
+      "redoCandidate": false
+    },
+    {
+      "id": "qb5EVXNbQSM",
+      "title": "How Honor Alert Helps My Navy Dad Stay Safe",
+      "length": "22:00",
+      "topic": "caregiver safety, aging veteran support",
+      "researchStatus": "requires research before embedding on a safety-resource page",
+      "embedTarget": "future caregiver safety page",
+      "redoCandidate": true
+    },
+    {
+      "id": "wMDFyiOJIB4",
+      "title": "VA Dental Program A System Failing Our Veterans",
+      "length": "12:56",
+      "topic": "VA dental access and failures",
+      "researchStatus": "requires research before embedding on a VA dental page",
+      "embedTarget": "future VA dental page",
+      "redoCandidate": true
+    },
+    {
+      "id": "OzE-1GGc8RE",
+      "title": "Veterans Left Stranded by the VA's Broken Handicapped Vehicle Program",
+      "length": "13:49",
+      "topic": "vehicle and mobility support",
+      "researchStatus": "requires research before embedding on a mobility/vehicle page",
+      "embedTarget": "future mobility support page",
+      "redoCandidate": true
+    },
+    {
+      "id": "71WUepMuCRU",
+      "title": "Critical cancer testing cutoff by Veterans Association, ALERT!",
+      "length": "14:37",
+      "topic": "cancer testing and care continuity",
+      "researchStatus": "requires research before embedding on a cancer-care page",
+      "embedTarget": "future cancer care page",
+      "redoCandidate": true
+    },
+    {
+      "id": "1WkY0Mg0xY8",
+      "title": "A Message to VA Secretary Doug Collins: Addressing Systemic Failures in Veterans' Care",
+      "length": "24:00",
+      "topic": "VA accountability and secretary response",
+      "researchStatus": "requires research before embedding on an accountability page",
+      "embedTarget": "future accountability page",
+      "redoCandidate": true
+    },
+    {
+      "id": "PsA_CkisEIE",
+      "title": "Huge List Of Veteran & Caretaker Resources For 2025",
+      "length": "0:40",
+      "topic": "resource list",
+      "researchStatus": "requires link review before embedding on resources page",
+      "embedTarget": "/resources/",
+      "redoCandidate": true
+    },
+    {
+      "id": "nnCIf10aSHU",
+      "title": "Message to VA Secretary Doug Collins - Please Help & Share This",
+      "length": "12:41",
+      "topic": "VA accountability and public appeal",
+      "researchStatus": "requires research before embedding on an accountability page",
+      "embedTarget": "future accountability page",
+      "redoCandidate": true
+    },
+    {
+      "id": "Ycjz7UF4YuM",
+      "title": "VA Help - Use This GPT To Navigate The VA System And Get Instant Help",
+      "length": "15:00",
+      "topic": "AI VA navigation help",
+      "researchStatus": "requires tool review before embedding on AI tools page",
+      "embedTarget": "future AI VA tools page",
+      "redoCandidate": true,
+      "relatedGpt": "https://chatgpt.com/g/g-67701e2aa25081918447542a2c578784-veterans-va-ai-navigator-by-registered-caretaker"
+    },
+    {
+      "id": "Cb0bCHeC7I4",
+      "title": "AI Tool For Navigating The Complex VA Website",
+      "length": "9:02",
+      "topic": "AI VA website navigation",
+      "researchStatus": "requires tool review before embedding on AI tools page",
+      "embedTarget": "future AI VA tools page",
+      "redoCandidate": true,
+      "relatedGpt": "https://chatgpt.com/g/g-67701e2aa25081918447542a2c578784-veterans-va-ai-navigator-by-registered-caretaker"
+    },
+    {
+      "id": "OM9s-MwG2tY",
+      "title": "AI Tool For Navigating The VA And Getting Your Benefits",
+      "length": "7:29",
+      "topic": "AI benefits navigation",
+      "researchStatus": "requires tool review before embedding on AI tools page",
+      "embedTarget": "future AI VA tools page",
+      "redoCandidate": true,
+      "relatedGpt": "https://chatgpt.com/g/g-676721ad05f481919b1d9f6ab5168b23-patriot-pathfinder-ai-for-veteran-benefits-v1"
+    },
+    {
+      "id": "fd6ICcVwWlw",
+      "title": "AI Tools For Searching And Navigating The VA (Veterans Administration)",
+      "length": "7:33",
+      "topic": "AI VA search and navigation",
+      "researchStatus": "requires tool review before embedding on AI tools page",
+      "embedTarget": "future AI VA tools page",
+      "redoCandidate": true,
+      "relatedGpt": "https://chatgpt.com/g/g-67701e2aa25081918447542a2c578784-veterans-va-ai-navigator-by-registered-caretaker"
+    },
+    {
+      "id": "fbXNUdoobkw",
+      "title": "Patriot Pathfinder AI for Veteran Benefits Introduction",
+      "length": "7:18",
+      "topic": "Patriot Pathfinder, AI benefits helper",
+      "researchStatus": "requires product review before embedding on AI tools page",
+      "embedTarget": "future AI VA tools page",
+      "redoCandidate": true,
+      "relatedGpt": "https://chatgpt.com/g/g-676721ad05f481919b1d9f6ab5168b23-patriot-pathfinder-ai-for-veteran-benefits-v1"
+    }
+  ]
+}
